@@ -7,6 +7,7 @@ Welcome to the meta-meson todo list!
 * Use a public u-boot source for Amlogic ref boards
 * restrict sdcard images to board with available u-boot
 * only provide tar.gz/ext4 image for boards without u-boot and multi-SoC boards
+* add vendor wifi modules
 * keep with latest stable yocto version
 * test
 * test
