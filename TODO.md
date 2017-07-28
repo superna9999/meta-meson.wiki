@@ -10,6 +10,7 @@ Welcome to the meta-meson todo list!
 * Use a public u-boot source for Amlogic ref boards
   * https://github.com/khadas/u-boot/commits/Nougat
 * restrict sdcard images to board with available u-boot
+* install boot.ini file for odroidc2 and kvim u-boot
 * only provide tar.gz/ext4 image for boards without u-boot and multi-SoC boards
 * add vendor wifi modules
 * keep with latest stable yocto version
