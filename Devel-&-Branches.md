@@ -21,4 +21,4 @@ Development Status
 Next version
 ============
 
-When Rocko appears, master will be moved to pyro-next, and rocko will be developed from master branch
+When Sume appears, master will be moved to rocko-next, and sumo will be developed from master branch
