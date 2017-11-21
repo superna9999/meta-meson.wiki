@@ -6,14 +6,17 @@ Branches
 - morty: last stable for morty
 - morty-next: last fixes/changes for inclusion in morty
 - pyro: last stable for pyro
-- master: last fixes/changes for inclusion in pyro
+- pyro-next: last fixes/changes for inclusion in pyro
+- rocko: last stable for rocko
+- master: last fixes/changes for inclusion in rocko
 
 Development Status
 ==================
 
 - krogoth: stalled & outdated, please do not use
-- morty: stalled, consider pyro when available
-- pyro: in development
+- morty: stalled & outdated, please do not use
+- pyro: stalled, consider rocko when available
+- rocko: in development
 
 Next version
 ============
