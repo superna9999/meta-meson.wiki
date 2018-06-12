@@ -10,6 +10,7 @@ Branches
 - rocko: last stable for rocko
 - rocko-next: last fixes/changes for inclusion in rocko
 - sumo: last stable for sumo
+- sumo-next: last fixes/changes for inclusion in sumo
 - master: last fixes/changes for inclusion in sumo
 
 
@@ -19,10 +20,10 @@ Development Status
 - krogoth: stalled & outdated, please do not use
 - morty: stalled & outdated, please do not use
 - pyro: stalled & outdated, please do not use
-- rocko: stalled, consider sumo when available
+- rocko: stalled, consider sumo
 - sumo: in development
 
 Next version
 ============
 
-When Sumo appears, master will be moved to sumo-next, and master branch will serve as development tree for sumo-next and next release
+When Thud appears, master will be moved to sumo-next, and master branch will serve as development tree for sumo-next and next release
