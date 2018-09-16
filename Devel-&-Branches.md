@@ -11,7 +11,7 @@ Branches
 - rocko-next: last fixes/changes for inclusion in rocko
 - sumo: last stable for sumo
 - sumo-next: last fixes/changes for inclusion in sumo
-- master: last fixes/changes for inclusion in sumo
+- master: last fixes/changes for inclusion in poky/oe-core master
 
 
 Development Status
@@ -21,7 +21,7 @@ Development Status
 - morty: stalled & outdated, please do not use
 - pyro: stalled & outdated, please do not use
 - rocko: stalled, consider sumo
-- sumo: in development
+- sumo: stable
 
 Next version
 ============
