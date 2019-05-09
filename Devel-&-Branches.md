@@ -11,6 +11,9 @@ Branches
 - rocko-next: last fixes/changes for inclusion in rocko
 - sumo: last stable for sumo
 - sumo-next: last fixes/changes for inclusion in sumo
+- thud: last stable for thud
+- thud-next: last fixes/changes for inclusion in thud
+- warrior: last stable for warrior
 - master: last fixes/changes for inclusion in poky/oe-core master
 
 
@@ -20,10 +23,12 @@ Development Status
 - krogoth: stalled & outdated, please do not use
 - morty: stalled & outdated, please do not use
 - pyro: stalled & outdated, please do not use
-- rocko: stalled, consider sumo
-- sumo: stable
+- rocko: stalled & outdated, please do not use
+- sumo: stalled, consider sumo
+- thud: stable
+- warrior: in development
 
 Next version
 ============
 
-When Thud appears, master will be moved to sumo-next, and master branch will serve as development tree for sumo-next and next release
+When Warrior appears, master will be moved to thud-next, and master branch will serve as development tree for warrior-next and next release
