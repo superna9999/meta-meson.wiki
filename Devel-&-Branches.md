@@ -15,6 +15,8 @@ Branches
 - thud-next: last fixes/changes for inclusion in thud
 - warrior: last stable for warrior
 - warrior-next: last fixes/changes for inclusion in warrior
+- zeus: last stable for zeus
+- zeus-next: last fixes/changes for inclusion in zeus
 - master: last fixes/changes for inclusion in poky/oe-core master
 
 Development Status
@@ -25,11 +27,11 @@ Development Status
 - pyro: stalled & outdated, please do not use
 - rocko: stalled & outdated, please do not use
 - sumo: stalled & outdated, please do not use
-- thud: stable, consider warrior
-- warrior: stable
-- zeus: in development
+- thud: talled & outdated, please do not use
+- warrior: stable, consider zeus
+- zeus: stable
 
 Next version
 ============
 
-When zeus appears, master will be moved to warrior-next, and master branch will serve as development tree for zeus-next and next release
+When dunfell appears, master will be moved to zeus-next, and master branch will serve as development tree for dunfell-next and next release
