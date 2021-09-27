@@ -1,13 +1,10 @@
 Welcome to the meta-meson todo list!
 
-# TODO (ordered by personnal preference)
+# ROADMAP
 
-* Add GPU libraries for FBdev/X/Wayland/GBM for S905 and S905X from Amlogic Buildroot release
-  * https://github.com/rockchip-linux/meta-rockchip/tree/master/recipes-graphics
-  * Done in meta-odroid
-* add vendor wifi modules
-* test
-* test
-* test
-
-Note: this is open to external pull-requests !
+[ ] Get rid of vendor u-boot
+[ ] Get rid of -sdboot variant for U-Boot Upstream supported boards
+[ ] Add eMMC board variants OR make medium independant images (sd, eMMC, USB, NVME, SATA, ...)
+[ ] Use common recipe for meson32 & meson64
+[ ] Enable fitImage by default
+[ ] Ease integration with Mender (double partitions instead of single)
