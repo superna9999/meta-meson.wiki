@@ -8,3 +8,4 @@ Welcome to the meta-meson todo list!
 * [ ] #112 Use common recipe for meson32 & meson64
 * [ ] #113 Enable fitImage by default
 * [ ] #114 Ease integration with Mender (double partitions instead of single)
+* [ ] #117 Get rid of u-boot-meson-gx and extend the u-boot recipe
