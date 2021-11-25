@@ -9,3 +9,4 @@ Welcome to the meta-meson todo list!
 * [ ] #113 Enable fitImage by default
 * [ ] #114 Ease integration with Mender (double partitions instead of single)
 * [X] #117 Get rid of u-boot-meson-gx and extend the u-boot recipe
+* [ ] #119 Make usage of amlogic-boot-fip Makefile feature
