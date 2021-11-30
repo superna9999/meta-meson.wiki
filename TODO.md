@@ -10,3 +10,4 @@ Welcome to the meta-meson todo list!
 * [X] #114 Ease integration with Mender (double partitions instead of single)
 * [X] #117 Get rid of u-boot-meson-gx and extend the u-boot recipe
 * [X] #119 Make usage of amlogic-boot-fip Makefile feature
+* [ ] #121 Add all missing WiFi and BT firmware for boards
