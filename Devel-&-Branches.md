@@ -31,10 +31,15 @@ Development Status
 - sumo: stalled & outdated, please do not use
 - thud: stalled & outdated, please do not use
 - warrior: stalled & outdated, please do not use
-- zeus: stable, consider dunfell
-- dunfell: stable, long term support
+- zeus:  stalled & outdated, please do not use
+- gatesgarth: stalled & outdated, please do not use
+- **dunfell: stable, long term support**
+- hardknott: stable, for long term support consider dunfell
+- honister: stable, aligned on master, for long term support consider dunfell
 
-Next version
-============
+Features
+========
 
-When gatersgarth appears, master will be moved to gatersgarth-next, and master branch will serve as development tree for gatersgarth-next and next release
+The most up-to-date features are on master, and possibly backported to the current stable branches.
+
+When possible they are backported to the current long term branch.
