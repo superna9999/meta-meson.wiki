@@ -76,6 +76,8 @@ Build
 $ bitbake core-image-base
 ```
 
+Test & issues reports are welcome in `meta-meson` issues !
+
 ## Foundries Linux microPlatform (LmP)
 
 (Instructions are Work In Progress)
@@ -93,6 +95,16 @@ $ bitbake core-image-base
 # bitbake lmp-base-console-image
 ```
 
+Test & issues reports are welcome in `meta-meson` issues !
+
 ## rauc.io
 
 TODO in https://github.com/rauc/meta-rauc-community
+
+Contributions are welcome !
+
+## meta-swupdate
+
+TODO in https://github.com/sbabic/meta-swupdate-boards
+
+Contributions are welcome !
