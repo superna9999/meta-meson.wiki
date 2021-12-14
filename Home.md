@@ -76,7 +76,7 @@ Build
 $ bitbake core-image-base
 ```
 
-Test & issues reports are welcome in `meta-meson` https://github.com/superna9999/meta-meson/issues/124 issue !
+Test & issues reports are welcome in `meta-meson` [#124](https://github.com/superna9999/meta-meson/issues/124) issue !
 
 ## Foundries Linux microPlatform (LmP)
 
@@ -95,16 +95,16 @@ Test & issues reports are welcome in `meta-meson` https://github.com/superna9999
 # bitbake lmp-base-console-image
 ```
 
-Test & issues reports are welcome in `meta-meson` https://github.com/superna9999/meta-meson/issues/125 issue !
+Test & issues reports are welcome in `meta-meson` [#125](https://github.com/superna9999/meta-meson/issues/125) issue !
 
 ## rauc.io
 
 TODO in https://github.com/rauc/meta-rauc-community
 
-Contributions are welcome, tracking in https://github.com/superna9999/meta-meson/issues/126 !
+Contributions are welcome, tracking in [#126](https://github.com/superna9999/meta-meson/issues/126) !
 
 ## meta-swupdate
 
 TODO in https://github.com/sbabic/meta-swupdate-boards
 
-Contributions are welcome, tracking in https://github.com/superna9999/meta-meson/issues/127 !
+Contributions are welcome, tracking in [#127](https://github.com/superna9999/meta-meson/issues/127) !
