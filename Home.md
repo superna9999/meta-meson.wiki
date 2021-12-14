@@ -93,20 +93,6 @@ $ bitbake core-image-base
 # bitbake lmp-base-console-image
 ```
 
-### local.conf changes
-
-Use the meta-meson kernel:
-
-```
--PREFERRED_PROVIDER_virtual/kernel ?= "linux-lmp"
-```
-
-Specify wireguard is part of the kernel:
-
-```
-+KERNEL_BUILTIN_WIREGUARD = "1"
-```
-
 ## rauc.io
 
 TODO in https://github.com/rauc/meta-rauc-community
