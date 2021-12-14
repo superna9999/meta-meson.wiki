@@ -78,6 +78,21 @@ $ bitbake core-image-base
 
 ## Foundries Linux microPlatform (LmP)
 
+(Instructions are Work In Progress)
+
+```
+# mkdir lmp && cd lmp
+# repo init -u https://github.com/foundriesio/lmp-manifest
+# repo sync
+# cd layers
+# git clone https://github.com/superna9999/meta-meson -b hardknott
+# MACHINE=libretech-cc source setup-environment
+# sed -i 's,PREFERRED_PROVIDER_virtual/kernel,#PREFERRED_PROVIDER_virtual/kernel,' conf/local.conf
+# echo 'KERNEL_BUILTIN_WIREGUARD = "1"' >> conf/local.conf
+# echo 'BBLAYERS += " ${OEROOT}/layers/meta-meson"' >> conf/bblayers.conf
+# bitbake lmp-base-console-image
+```
+
 ### local.conf changes
 
 Use the meta-meson kernel:
@@ -94,4 +109,4 @@ Specify wireguard is part of the kernel:
 
 ## rauc.io
 
-TODO
+TODO in https://github.com/rauc/meta-rauc-community
