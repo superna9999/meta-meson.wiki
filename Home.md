@@ -48,8 +48,6 @@ When possible they are backported to the current long term branch.
 
 Sample integration to `meta-mender-community` has been submitted at https://github.com/mendersoftware/meta-mender-community/pull/253
 
-### Howto
-
 Download the source:
 
 ```
