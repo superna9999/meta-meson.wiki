@@ -47,3 +47,7 @@ Specify wireguard is part of the kernel:
 ```
 +KERNEL_BUILTIN_WIREGUARD = "1"
 ```
+
+## rauc.io
+
+TODO
