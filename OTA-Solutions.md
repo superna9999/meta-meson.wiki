@@ -1,9 +1,8 @@
-* mender.io
+## mender.io
 
 Sample integration to `meta-mender-community` has been submitted at https://github.com/mendersoftware/meta-mender-community/pull/253
 
-Howto
------
+### Howto
 
 Download the source:
 
@@ -33,10 +32,9 @@ Build
 $ bitbake core-image-base
 ```
 
-* Foundries Linux microPlatform (LmP)
+## Foundries Linux microPlatform (LmP)
 
-local.conf changes
-------------------
+### local.conf changes
 
 Use the meta-meson kernel:
 
