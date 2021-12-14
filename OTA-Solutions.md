@@ -10,12 +10,12 @@ Download the source:
 # mkdir mender-amlogic
 # cd mender-amlogic
 # repo init \
-           -u https://github.com/superna9999/meta-mender-community/tree/meta-mender-amlogic \
+           -u https://github.com/superna9999/meta-mender-community \
            -m meta-mender-amlogic/scripts/manifest-amlogic.xml \
            -b meta-mender-amlogic
 # repo sync
 # cd sources/meta-mender-community
-# git fetch https://github.com/superna9999/meta-mender-community/tree/meta-mender-amlogic meta-mender-amlogic
+# git fetch https://github.com/superna9999/meta-mender-community meta-mender-amlogic
 # git checkout FETCH_HEAD
 # cd ../..
 ```
