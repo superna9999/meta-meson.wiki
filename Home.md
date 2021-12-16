@@ -80,20 +80,7 @@ Test & issues reports are welcome in `meta-meson` [#124](https://github.com/supe
 
 ## Foundries Linux microPlatform (LmP)
 
-(Instructions are Work In Progress)
-
-```
-# mkdir lmp && cd lmp
-# repo init -u https://github.com/foundriesio/lmp-manifest
-# repo sync
-# cd layers
-# git clone https://github.com/superna9999/meta-meson -b hardknott
-# MACHINE=libretech-cc source setup-environment
-# sed -i 's,PREFERRED_PROVIDER_virtual/kernel,#PREFERRED_PROVIDER_virtual/kernel,' conf/local.conf
-# echo 'KERNEL_BUILTIN_WIREGUARD = "1"' >> conf/local.conf
-# echo 'BBLAYERS += " ${OEROOT}/layers/meta-meson"' >> conf/bblayers.conf
-# bitbake lmp-base-console-image
-```
+A BSP layer exists at https://github.com/superna9999/meta-lmp-meson
 
 Test & issues reports are welcome in `meta-meson` [#125](https://github.com/superna9999/meta-meson/issues/125) issue !
 
