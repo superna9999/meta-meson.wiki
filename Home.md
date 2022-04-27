@@ -32,9 +32,10 @@ Welcome to the meta-meson wiki!
 - warrior: stalled & outdated, please do not use
 - zeus:  stalled & outdated, please do not use
 - gatesgarth: stalled & outdated, please do not use
-- **dunfell: stable, long term support**
+- **dunfell: stable, long term support, for new features consider kirkstone**
 - hardknott: stable, for long term support consider dunfell
-- honister: stable, aligned on master, for long term support consider dunfell
+- honister: stable, for long term support consider dunfell or kirkstone
+- **kirkstone: aligned on master, stable, long term support**
 
 ## Features
 
